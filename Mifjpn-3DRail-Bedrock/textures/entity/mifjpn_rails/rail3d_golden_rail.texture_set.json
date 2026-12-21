@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "rail3d_golden_rail",
+    "metalness_emissive_roughness": "rail3d_golden_rail_mer",
+    "normal": "rail3d_golden_rail_normal"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "rail3d_detector_rail",
+    "metalness_emissive_roughness": "rail3d_detector_rail_mer",
+    "normal": "rail3d_detector_rail_normal"
+  }
+}
