@@ -8,8 +8,6 @@
 
 Procedural **3D Attachable Handheld Railway Tracks & 128x128 Forged-Steel / Gold / Emissive Redstone 3D-Relief Track PBR Overlay (`Mifjpn-3DRail-Bedrock.mcpack`)** engineered for **Minecraft Bedrock Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者モデルを使用せず、クレオソート枕木の自然な木目色むら・角度揺らぎ・鍛造I形鋼レール・犬釘リベット・24Kゴールド導体・高輝度レッドストーン発光を備えた統合版全8状態の 128x128 立体法線レール PBR（`_normal` / `_mer`）と、手持ち4種の 3D Attachable レールジオメトリを `NumPy` + `Pillow` から自動合成するオーバーレイパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
@@ -28,9 +26,6 @@ Procedural **3D Attachable Handheld Railway Tracks & 128x128 Forged-Steel / Gold
 | :--- | :--- |
 | **`Mifjpn-3DRail-Bedrock.mcpack`** | Compiled Bedrock 26.0+ 3D attachable & 128x 3D-relief PBR rail overlay |
 | `Mifjpn-3DRail-Bedrock/` | Unpacked 8 block PBR sets, 4 handheld 3D `.geo.json` & attachables, animations & `pack_icon.png` |
-| `rail_solver.py` | Periodic noise perturbation, Gaussian kernel & DirectX (`-Y`) normal/MER serializer |
-| `rail_assets.py` | Creosote sleeper & steel/gold/redstone track synthesizer, radial curve solver & 3D attachables |
-| `build_rail_bedrock.py` | Clean build & `.mcpack` packager |
 
 ---
 
